@@ -455,3 +455,6 @@ body{overflow-x:clip}
 
 /* — v31: headline balance extended to h1/.display (case heroes were not covered by the v23 rule) — */
 h1,.h1,.display{text-wrap:balance}
+
+/* — v33: nowrap helper — keeps a two-word phrase on one line even after the reveal splitter — */
+.nw{white-space:nowrap}
